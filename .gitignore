@@ -1,0 +1,33 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Rails
+backend/config/master.key
+backend/log/*
+!backend/log/.keep
+backend/tmp/*
+!backend/tmp/.keep
+backend/storage/*
+!backend/storage/.keep
+backend/vendor/bundle
+backend/.bundle
+
+# Web / Node
+web/node_modules
+web/dist
+web/.vite
+web/coverage
+*.tsbuildinfo
+
+# Mobile (Fase 1)
+mobile/node_modules
+mobile/.expo
+mobile/android
+mobile/ios
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
